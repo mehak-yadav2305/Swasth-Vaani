@@ -1,0 +1,6 @@
+{
+  "name": "Swasth Vaani",
+  "description": "Voice-first healthcare communication assistant that helps people upload medical reports and understand their health information in simple Hindi, English, and regional languages.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
